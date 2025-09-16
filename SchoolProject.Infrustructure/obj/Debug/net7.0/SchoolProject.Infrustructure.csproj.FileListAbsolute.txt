@@ -1,0 +1,17 @@
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\bin\Debug\net7.0\SchoolProject.Infrustructure.deps.json
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\bin\Debug\net7.0\SchoolProject.Infrustructure.runtimeconfig.json
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\bin\Debug\net7.0\SchoolProject.Infrustructure.dll
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\bin\Debug\net7.0\SchoolProject.Infrustructure.pdb
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\bin\Debug\net7.0\SchoolProject.Data.dll
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\bin\Debug\net7.0\SchoolProject.Data.pdb
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\obj\Debug\net7.0\SchoolProject.Infrustructure.csproj.AssemblyReference.cache
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\obj\Debug\net7.0\SchoolProject.Infrustructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\obj\Debug\net7.0\SchoolProject.Infrustructure.AssemblyInfoInputs.cache
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\obj\Debug\net7.0\SchoolProject.Infrustructure.AssemblyInfo.cs
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\obj\Debug\net7.0\SchoolProject.Infrustructure.csproj.CoreCompileInputs.cache
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\obj\Debug\net7.0\SchoolProject.Infrustructure.csproj.CopyComplete
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\obj\Debug\net7.0\SchoolProject.Infrustructure.dll
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\obj\Debug\net7.0\refint\SchoolProject.Infrustructure.dll
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\obj\Debug\net7.0\SchoolProject.Infrustructure.pdb
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\obj\Debug\net7.0\SchoolProject.Infrustructure.genruntimeconfig.cache
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Infrustructure\obj\Debug\net7.0\ref\SchoolProject.Infrustructure.dll

@@ -1,0 +1,11 @@
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Data\bin\Debug\net7.0\SchoolProject.Data.deps.json
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Data\bin\Debug\net7.0\SchoolProject.Data.dll
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Data\bin\Debug\net7.0\SchoolProject.Data.pdb
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Data\obj\Debug\net7.0\SchoolProject.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Data\obj\Debug\net7.0\SchoolProject.Data.AssemblyInfoInputs.cache
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Data\obj\Debug\net7.0\SchoolProject.Data.AssemblyInfo.cs
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Data\obj\Debug\net7.0\SchoolProject.Data.csproj.CoreCompileInputs.cache
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Data\obj\Debug\net7.0\SchoolProject.Data.dll
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Data\obj\Debug\net7.0\refint\SchoolProject.Data.dll
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Data\obj\Debug\net7.0\SchoolProject.Data.pdb
+C:\Users\SalmaMohsen\source\repos\Project\SchoolProject\SchoolProject.Data\obj\Debug\net7.0\ref\SchoolProject.Data.dll
